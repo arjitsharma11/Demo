@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shree Shiv Book Depot | Official</title>
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; font-family: 'Segoe UI', Arial; }
+        body { background: #f4f4f4; color: #333; }
+        
+        /* Header */
+        header { background: #002366; color: #f39c12; padding: 40px 20px; text-align: center; border-bottom: 5px solid #f39c12; }
+        header h1 { font-size: 2.5rem; margin-bottom: 5px; color: #fff; }
+        
+        /* Intro Section */
+        .intro { background: white; padding: 30px; margin: 20px; border-radius: 15px; text-align: center; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        
+        /* Grid */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; padding: 20px; }
+        
+        /* Card */
+        .card { background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.1); text-align: center; padding: 15px; border: 1px solid #ddd; }
+        .card img { width: 100%; height: 250px; object-fit: contain; margin-bottom: 15px; background: #fff; }
+        .card h3 { font-size: 1.1rem; margin-bottom: 10px; color: #002366; height: 50px; overflow: hidden; }
+        .price { font-size: 1.2rem; font-weight: bold; color: #e67e22; margin-bottom: 15px; }
+        
+        /* Button */
+        .btn { background: #25D366; color: white; border: none; padding: 12px; width: 100%; border-radius: 10px; font-weight: bold; cursor: pointer; text-decoration: none; display: inline-block; }
+        
+        /* Footer/Map */
+        .footer { background: #002366; color: white; padding: 40px 20px; text-align: center; margin-top: 40px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>SHREE SHIV BOOK DEPOT</h1>
+    <p>Sheoran Residency, Avantika, Ghaziabad</p>
+</header>
+
+<section class="intro">
+    <h2>Welcome to Our Digital Shop</h2>
+    <p>Humare paas NCERT aur RD Sharma ka poora stock available hai. Niche di gayi list se apna order WhatsApp par confirm karein.</p>
+</section>
+
+<div class="grid">
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/91M8lXvHqHL.jpg" alt="RD Sharma 11">
+        <h3>RD Sharma Mathematics - Class 11</h3>
+        <p class="price">₹650</p>
+        <button class="btn" onclick="order('RD Sharma Class 11', '₹650')">Order on WhatsApp</button>
+    </div>
+
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/81Mue7mR1pL.jpg" alt="RD Sharma 10">
+        <h3>RD Sharma Mathematics - Class 10</h3>
+        <p class="price">₹595</p>
+        <button class="btn" onclick="order('RD Sharma Class 10', '₹595')">Order on WhatsApp</button>
+    </div>
+
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/81S9S5v23JL.jpg" alt="RD Sharma 9">
+        <h3>RD Sharma Mathematics - Class 9</h3>
+        <p class="price">₹450</p>
+        <button class="btn" onclick="order('RD Sharma Class 9', '₹450')">Order on WhatsApp</button>
+    </div>
+
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/81p-76vH+VL.jpg" alt="NCERT 8">
+        <h3>NCERT Maths - Class 8</h3>
+        <p class="price">₹65</p>
+        <button class="btn" onclick="order('NCERT Maths Class 8', '₹65')">Order on WhatsApp</button>
+    </div>
+
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/71XmIovG3rL.jpg" alt="NCERT 7">
+        <h3>NCERT Maths - Class 7</h3>
+        <p class="price">₹65</p>
+        <button class="btn" onclick="order('NCERT Maths Class 7', '₹65')">Order on WhatsApp</button>
+    </div>
+
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/71RNo5p-52L.jpg" alt="NCERT 6">
+        <h3>NCERT Maths - Class 6</h3>
+        <p class="price">₹60</p>
+        <button class="btn" onclick="order('NCERT Maths Class 6', '₹60')">Order on WhatsApp</button>
+    </div>
+</div>
+
+<div class="footer">
+    <h3>📍 Find Us</h3>
+    <p>Sheoran Residency, Avantika, Ghaziabad</p>
+    <p style="margin-top: 20px; font-size: 0.8rem; opacity: 0.7;">Developed by Arjit Sharma (KDB)</p>
+</div>
+
+<script>
+    function order(name, price) {
+        const phone = "919311208059";
+        const msg = `Namaste Shree Shiv Book Depot!\n\nWebsite Order:\nBook: ${name}\nPrice: ${price}\n\nKya ye stock mein hai?`;
+        window.open(`https://api.whatsapp.com/send?phone=${phone}&text=${encodeURIComponent(msg)}`);
+    }
+</script>
+
+</body>
+</html>
